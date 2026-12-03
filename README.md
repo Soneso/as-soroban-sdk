@@ -1,5 +1,8 @@
 # [Stellar Soroban SDK for AssemblyScript](https://github.com/Soneso/as-soroban-sdk)
 
+> [!WARNING]
+> This SDK is no longer maintained. The last release, 1.2.0, supports Protocol 23. To write Soroban contracts, use the [Rust Soroban SDK](https://github.com/stellar/rs-soroban-sdk), which Stellar maintains.
+
 ![v1.2.0](https://img.shields.io/badge/v1.2.0-green.svg)
 
 This AssemblyScript SDK is for writing contracts for [Soroban](https://soroban.stellar.org). Soroban is a smart contracts platform from Stellar that is designed with purpose and built to perform.
